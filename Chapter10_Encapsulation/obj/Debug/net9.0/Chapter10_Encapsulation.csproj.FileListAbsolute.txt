@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\bin\Debug\net9.0\Chapter10_Encapsulation.exe
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\bin\Debug\net9.0\Chapter10_Encapsulation.deps.json
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\bin\Debug\net9.0\Chapter10_Encapsulation.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\bin\Debug\net9.0\Chapter10_Encapsulation.dll
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\bin\Debug\net9.0\Chapter10_Encapsulation.pdb
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.dll
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\refint\Chapter10_Encapsulation.dll
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.pdb
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\Chapter10_Encapsulation.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter10_Encapsulation\obj\Debug\net9.0\ref\Chapter10_Encapsulation.dll

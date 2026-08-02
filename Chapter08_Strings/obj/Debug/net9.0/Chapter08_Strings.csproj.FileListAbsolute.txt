@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter08_Strings\bin\Debug\net9.0\Chapter08_Strings.exe
+C:\Projects\Studying_Csharp\Chapter08_Strings\bin\Debug\net9.0\Chapter08_Strings.deps.json
+C:\Projects\Studying_Csharp\Chapter08_Strings\bin\Debug\net9.0\Chapter08_Strings.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter08_Strings\bin\Debug\net9.0\Chapter08_Strings.dll
+C:\Projects\Studying_Csharp\Chapter08_Strings\bin\Debug\net9.0\Chapter08_Strings.pdb
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.dll
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\refint\Chapter08_Strings.dll
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.pdb
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\Chapter08_Strings.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter08_Strings\obj\Debug\net9.0\ref\Chapter08_Strings.dll

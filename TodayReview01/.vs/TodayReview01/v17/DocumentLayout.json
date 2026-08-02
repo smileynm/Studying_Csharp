@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Studying_Csharp\\TodayReview01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90E040E3-0855-BBEC-8289-DB02AD42214D}|TodayReview01.csproj|c:\\projects\\studying_csharp\\todayreview01\\studentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90E040E3-0855-BBEC-8289-DB02AD42214D}|TodayReview01.csproj|solutionrelative:studentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90E040E3-0855-BBEC-8289-DB02AD42214D}|TodayReview01.csproj|c:\\projects\\studying_csharp\\todayreview01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90E040E3-0855-BBEC-8289-DB02AD42214D}|TodayReview01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90E040E3-0855-BBEC-8289-DB02AD42214D}|TodayReview01.csproj|c:\\projects\\studying_csharp\\todayreview01\\review.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{90E040E3-0855-BBEC-8289-DB02AD42214D}|TodayReview01.csproj|solutionrelative:review.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRecord.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\TodayReview01\\StudentRecord.cs",
+              "RelativeDocumentMoniker": "StudentRecord.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\TodayReview01\\StudentRecord.cs",
+              "RelativeToolTip": "StudentRecord.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T17:03:26.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "REVIEW.md",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\TodayReview01\\REVIEW.md",
+              "RelativeDocumentMoniker": "REVIEW.md",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\TodayReview01\\REVIEW.md",
+              "RelativeToolTip": "REVIEW.md",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-07-27T17:03:17.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\TodayReview01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\TodayReview01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T17:03:15.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

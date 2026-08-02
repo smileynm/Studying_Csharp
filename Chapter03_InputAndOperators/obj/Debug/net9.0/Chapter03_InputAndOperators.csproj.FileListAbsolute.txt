@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\bin\Debug\net9.0\Chapter03_InputAndOperators.exe
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\bin\Debug\net9.0\Chapter03_InputAndOperators.deps.json
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\bin\Debug\net9.0\Chapter03_InputAndOperators.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\bin\Debug\net9.0\Chapter03_InputAndOperators.dll
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\bin\Debug\net9.0\Chapter03_InputAndOperators.pdb
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.dll
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\refint\Chapter03_InputAndOperators.dll
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.pdb
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\Chapter03_InputAndOperators.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter03_InputAndOperators\obj\Debug\net9.0\ref\Chapter03_InputAndOperators.dll

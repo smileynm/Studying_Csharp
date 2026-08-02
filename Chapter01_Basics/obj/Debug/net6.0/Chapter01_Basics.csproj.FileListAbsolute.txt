@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter01_Basics\bin\Debug\net6.0\Chapter01_Basics.exe
+C:\Projects\Studying_Csharp\Chapter01_Basics\bin\Debug\net6.0\Chapter01_Basics.deps.json
+C:\Projects\Studying_Csharp\Chapter01_Basics\bin\Debug\net6.0\Chapter01_Basics.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter01_Basics\bin\Debug\net6.0\Chapter01_Basics.dll
+C:\Projects\Studying_Csharp\Chapter01_Basics\bin\Debug\net6.0\Chapter01_Basics.pdb
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.dll
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\refint\Chapter01_Basics.dll
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.pdb
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\Chapter01_Basics.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter01_Basics\obj\Debug\net6.0\ref\Chapter01_Basics.dll

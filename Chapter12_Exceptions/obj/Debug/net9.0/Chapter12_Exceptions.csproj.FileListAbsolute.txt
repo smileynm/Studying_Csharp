@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\bin\Debug\net9.0\Chapter12_Exceptions.exe
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\bin\Debug\net9.0\Chapter12_Exceptions.deps.json
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\bin\Debug\net9.0\Chapter12_Exceptions.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\bin\Debug\net9.0\Chapter12_Exceptions.dll
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\bin\Debug\net9.0\Chapter12_Exceptions.pdb
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.dll
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\refint\Chapter12_Exceptions.dll
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.pdb
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\Chapter12_Exceptions.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter12_Exceptions\obj\Debug\net9.0\ref\Chapter12_Exceptions.dll

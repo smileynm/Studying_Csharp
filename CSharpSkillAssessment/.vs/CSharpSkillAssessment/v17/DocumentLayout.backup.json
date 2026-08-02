@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Studying_Csharp\\CSharpSkillAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70950789-ED38-2771-87F1-2A5B5D1583DD}|CSharpSkillAssessment.csproj|c:\\projects\\studying_csharp\\csharpskillassessment\\exercises\\usersolutions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70950789-ED38-2771-87F1-2A5B5D1583DD}|CSharpSkillAssessment.csproj|solutionrelative:exercises\\usersolutions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserSolutions.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\CSharpSkillAssessment\\Exercises\\UserSolutions.cs",
+              "RelativeDocumentMoniker": "Exercises\\UserSolutions.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\CSharpSkillAssessment\\Exercises\\UserSolutions.cs",
+              "RelativeToolTip": "Exercises\\UserSolutions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T17:28:34.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

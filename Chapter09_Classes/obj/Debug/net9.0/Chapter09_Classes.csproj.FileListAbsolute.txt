@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter09_Classes\bin\Debug\net9.0\Chapter09_Classes.exe
+C:\Projects\Studying_Csharp\Chapter09_Classes\bin\Debug\net9.0\Chapter09_Classes.deps.json
+C:\Projects\Studying_Csharp\Chapter09_Classes\bin\Debug\net9.0\Chapter09_Classes.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter09_Classes\bin\Debug\net9.0\Chapter09_Classes.dll
+C:\Projects\Studying_Csharp\Chapter09_Classes\bin\Debug\net9.0\Chapter09_Classes.pdb
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.dll
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\refint\Chapter09_Classes.dll
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.pdb
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\Chapter09_Classes.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter09_Classes\obj\Debug\net9.0\ref\Chapter09_Classes.dll

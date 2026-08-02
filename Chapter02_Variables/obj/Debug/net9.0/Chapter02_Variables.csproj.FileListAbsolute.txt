@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter02_Variables\bin\Debug\net9.0\Chapter02_Variables.exe
+C:\Projects\Studying_Csharp\Chapter02_Variables\bin\Debug\net9.0\Chapter02_Variables.deps.json
+C:\Projects\Studying_Csharp\Chapter02_Variables\bin\Debug\net9.0\Chapter02_Variables.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter02_Variables\bin\Debug\net9.0\Chapter02_Variables.dll
+C:\Projects\Studying_Csharp\Chapter02_Variables\bin\Debug\net9.0\Chapter02_Variables.pdb
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.dll
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\refint\Chapter02_Variables.dll
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.pdb
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\Chapter02_Variables.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter02_Variables\obj\Debug\net9.0\ref\Chapter02_Variables.dll

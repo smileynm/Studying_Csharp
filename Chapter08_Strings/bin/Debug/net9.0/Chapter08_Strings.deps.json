@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Chapter08_Strings/1.0.0": {
+        "runtime": {
+          "Chapter08_Strings.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Chapter08_Strings/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

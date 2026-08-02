@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter13_Linq\bin\Debug\net9.0\Chapter13_Linq.exe
+C:\Projects\Studying_Csharp\Chapter13_Linq\bin\Debug\net9.0\Chapter13_Linq.deps.json
+C:\Projects\Studying_Csharp\Chapter13_Linq\bin\Debug\net9.0\Chapter13_Linq.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter13_Linq\bin\Debug\net9.0\Chapter13_Linq.dll
+C:\Projects\Studying_Csharp\Chapter13_Linq\bin\Debug\net9.0\Chapter13_Linq.pdb
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.dll
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\refint\Chapter13_Linq.dll
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.pdb
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\ref\Chapter13_Linq.dll

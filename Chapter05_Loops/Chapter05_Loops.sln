@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37516.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chapter05_Loops", "Chapter05_Loops.csproj", "{8D617AA8-9F3D-E538-6087-A91062256A73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D617AA8-9F3D-E538-6087-A91062256A73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D617AA8-9F3D-E538-6087-A91062256A73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D617AA8-9F3D-E538-6087-A91062256A73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D617AA8-9F3D-E538-6087-A91062256A73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCEFD329-BF6E-41C1-853A-FE922EA8052A}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,67 @@
+{
+  "Name": "\uB9C8\uB978\uBE44",
+  "StartedAt": "2026-07-28T02:52:48.2757113+09:00",
+  "CompletedAt": "2026-07-28T02:55:33.4548557+09:00",
+  "Answers": [
+    {
+      "QuestionNumber": 1,
+      "SelectedChoice": 1,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    },
+    {
+      "QuestionNumber": 2,
+      "SelectedChoice": 2,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    },
+    {
+      "QuestionNumber": 3,
+      "SelectedChoice": 1,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    },
+    {
+      "QuestionNumber": 4,
+      "SelectedChoice": 1,
+      "IsCorrect": false,
+      "EarnedPoints": 0
+    },
+    {
+      "QuestionNumber": 5,
+      "SelectedChoice": 2,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    },
+    {
+      "QuestionNumber": 6,
+      "SelectedChoice": 3,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    },
+    {
+      "QuestionNumber": 7,
+      "SelectedChoice": 3,
+      "IsCorrect": false,
+      "EarnedPoints": 0
+    },
+    {
+      "QuestionNumber": 8,
+      "SelectedChoice": 1,
+      "IsCorrect": false,
+      "EarnedPoints": 0
+    },
+    {
+      "QuestionNumber": 9,
+      "SelectedChoice": 2,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    },
+    {
+      "QuestionNumber": 10,
+      "SelectedChoice": 1,
+      "IsCorrect": true,
+      "EarnedPoints": 3
+    }
+  ]
+}

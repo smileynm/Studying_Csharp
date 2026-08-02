@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\bin\Debug\net6.0\CSharpSkillAssessment.exe
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\bin\Debug\net6.0\CSharpSkillAssessment.deps.json
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\bin\Debug\net6.0\CSharpSkillAssessment.runtimeconfig.json
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\bin\Debug\net6.0\CSharpSkillAssessment.dll
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\bin\Debug\net6.0\CSharpSkillAssessment.pdb
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.dll
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\refint\CSharpSkillAssessment.dll
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.pdb
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\CSharpSkillAssessment.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\CSharpSkillAssessment\obj\Debug\net6.0\ref\CSharpSkillAssessment.dll

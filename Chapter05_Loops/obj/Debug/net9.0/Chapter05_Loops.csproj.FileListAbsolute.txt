@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter05_Loops\bin\Debug\net9.0\Chapter05_Loops.exe
+C:\Projects\Studying_Csharp\Chapter05_Loops\bin\Debug\net9.0\Chapter05_Loops.deps.json
+C:\Projects\Studying_Csharp\Chapter05_Loops\bin\Debug\net9.0\Chapter05_Loops.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter05_Loops\bin\Debug\net9.0\Chapter05_Loops.dll
+C:\Projects\Studying_Csharp\Chapter05_Loops\bin\Debug\net9.0\Chapter05_Loops.pdb
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.dll
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\refint\Chapter05_Loops.dll
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.pdb
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\Chapter05_Loops.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter05_Loops\obj\Debug\net9.0\ref\Chapter05_Loops.dll

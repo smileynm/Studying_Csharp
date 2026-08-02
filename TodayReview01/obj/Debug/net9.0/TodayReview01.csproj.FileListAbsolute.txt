@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\TodayReview01\bin\Debug\net9.0\TodayReview01.exe
+C:\Projects\Studying_Csharp\TodayReview01\bin\Debug\net9.0\TodayReview01.deps.json
+C:\Projects\Studying_Csharp\TodayReview01\bin\Debug\net9.0\TodayReview01.runtimeconfig.json
+C:\Projects\Studying_Csharp\TodayReview01\bin\Debug\net9.0\TodayReview01.dll
+C:\Projects\Studying_Csharp\TodayReview01\bin\Debug\net9.0\TodayReview01.pdb
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.dll
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\refint\TodayReview01.dll
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.pdb
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\TodayReview01.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\TodayReview01\obj\Debug\net9.0\ref\TodayReview01.dll

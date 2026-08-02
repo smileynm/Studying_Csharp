@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\bin\Debug\net9.0\Chapter04_Conditionals.exe
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\bin\Debug\net9.0\Chapter04_Conditionals.deps.json
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\bin\Debug\net9.0\Chapter04_Conditionals.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\bin\Debug\net9.0\Chapter04_Conditionals.dll
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\bin\Debug\net9.0\Chapter04_Conditionals.pdb
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.dll
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\refint\Chapter04_Conditionals.dll
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.pdb
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\Chapter04_Conditionals.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter04_Conditionals\obj\Debug\net9.0\ref\Chapter04_Conditionals.dll

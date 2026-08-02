@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Studying_Csharp\\Chapter06_Collections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CBBA16-51A2-C53B-879B-E4387836812C}|Chapter06_Collections.csproj|c:\\projects\\studying_csharp\\chapter06_collections\\chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CBBA16-51A2-C53B-879B-E4387836812C}|Chapter06_Collections.csproj|solutionrelative:chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CBBA16-51A2-C53B-879B-E4387836812C}|Chapter06_Collections.csproj|c:\\projects\\studying_csharp\\chapter06_collections\\lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A8CBBA16-51A2-C53B-879B-E4387836812C}|Chapter06_Collections.csproj|solutionrelative:lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChapterTest.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter06_Collections\\ChapterTest.cs",
+              "RelativeDocumentMoniker": "ChapterTest.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter06_Collections\\ChapterTest.cs",
+              "RelativeToolTip": "ChapterTest.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T16:11:26.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LESSON.md",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter06_Collections\\LESSON.md",
+              "RelativeDocumentMoniker": "LESSON.md",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter06_Collections\\LESSON.md",
+              "RelativeToolTip": "LESSON.md",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-07-27T16:08:42.966Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

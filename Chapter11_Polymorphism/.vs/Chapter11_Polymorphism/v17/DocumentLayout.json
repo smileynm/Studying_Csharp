@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|c:\\projects\\studying_csharp\\chapter11_polymorphism\\cashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|solutionrelative:cashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|c:\\projects\\studying_csharp\\chapter11_polymorphism\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|solutionrelative:cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|c:\\projects\\studying_csharp\\chapter11_polymorphism\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|solutionrelative:ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|c:\\projects\\studying_csharp\\chapter11_polymorphism\\chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|solutionrelative:chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|c:\\projects\\studying_csharp\\chapter11_polymorphism\\lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{E67DDA7A-850C-0FBB-3D9D-4BB6E822A03D}|Chapter11_Polymorphism.csproj|solutionrelative:lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChapterTest.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\ChapterTest.cs",
+              "RelativeDocumentMoniker": "ChapterTest.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\ChapterTest.cs",
+              "RelativeToolTip": "ChapterTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:05:09.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPayment.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\IPayment.cs",
+              "RelativeDocumentMoniker": "IPayment.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\IPayment.cs",
+              "RelativeToolTip": "IPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:05:05.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CashPayment.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\CashPayment.cs",
+              "RelativeDocumentMoniker": "CashPayment.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\CashPayment.cs",
+              "RelativeToolTip": "CashPayment.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:04:36.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CardPayment.cs",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\CardPayment.cs",
+              "RelativeDocumentMoniker": "CardPayment.cs",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\CardPayment.cs",
+              "RelativeToolTip": "CardPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:00:01.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LESSON.md",
+              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\LESSON.md",
+              "RelativeDocumentMoniker": "LESSON.md",
+              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter11_Polymorphism\\LESSON.md",
+              "RelativeToolTip": "LESSON.md",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-07-28T14:23:53.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter06_Collections\bin\Debug\net9.0\Chapter06_Collections.exe
+C:\Projects\Studying_Csharp\Chapter06_Collections\bin\Debug\net9.0\Chapter06_Collections.deps.json
+C:\Projects\Studying_Csharp\Chapter06_Collections\bin\Debug\net9.0\Chapter06_Collections.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter06_Collections\bin\Debug\net9.0\Chapter06_Collections.dll
+C:\Projects\Studying_Csharp\Chapter06_Collections\bin\Debug\net9.0\Chapter06_Collections.pdb
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.dll
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\refint\Chapter06_Collections.dll
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.pdb
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\Chapter06_Collections.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter06_Collections\obj\Debug\net9.0\ref\Chapter06_Collections.dll

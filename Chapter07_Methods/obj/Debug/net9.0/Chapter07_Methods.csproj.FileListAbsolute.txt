@@ -1,0 +1,14 @@
+C:\Projects\Studying_Csharp\Chapter07_Methods\bin\Debug\net9.0\Chapter07_Methods.exe
+C:\Projects\Studying_Csharp\Chapter07_Methods\bin\Debug\net9.0\Chapter07_Methods.deps.json
+C:\Projects\Studying_Csharp\Chapter07_Methods\bin\Debug\net9.0\Chapter07_Methods.runtimeconfig.json
+C:\Projects\Studying_Csharp\Chapter07_Methods\bin\Debug\net9.0\Chapter07_Methods.dll
+C:\Projects\Studying_Csharp\Chapter07_Methods\bin\Debug\net9.0\Chapter07_Methods.pdb
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.AssemblyInfoInputs.cache
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.AssemblyInfo.cs
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.csproj.CoreCompileInputs.cache
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.dll
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\refint\Chapter07_Methods.dll
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.pdb
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\Chapter07_Methods.genruntimeconfig.cache
+C:\Projects\Studying_Csharp\Chapter07_Methods\obj\Debug\net9.0\ref\Chapter07_Methods.dll
