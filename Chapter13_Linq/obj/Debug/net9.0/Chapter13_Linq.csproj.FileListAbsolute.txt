@@ -12,3 +12,4 @@ C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\refint\Chapter13_Lin
 C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.pdb
 C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.genruntimeconfig.cache
 C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\ref\Chapter13_Linq.dll
+C:\Projects\Studying_Csharp\Chapter13_Linq\obj\Debug\net9.0\Chapter13_Linq.sourcelink.json
