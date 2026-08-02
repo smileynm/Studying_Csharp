@@ -1,0 +1,15 @@
+C:\project\Studying_Csharp\Chapter14_Delegates\bin\Debug\net9.0\Chapter14_Delegates.exe
+C:\project\Studying_Csharp\Chapter14_Delegates\bin\Debug\net9.0\Chapter14_Delegates.deps.json
+C:\project\Studying_Csharp\Chapter14_Delegates\bin\Debug\net9.0\Chapter14_Delegates.runtimeconfig.json
+C:\project\Studying_Csharp\Chapter14_Delegates\bin\Debug\net9.0\Chapter14_Delegates.dll
+C:\project\Studying_Csharp\Chapter14_Delegates\bin\Debug\net9.0\Chapter14_Delegates.pdb
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.GeneratedMSBuildEditorConfig.editorconfig
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.AssemblyInfoInputs.cache
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.AssemblyInfo.cs
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.csproj.CoreCompileInputs.cache
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.sourcelink.json
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.dll
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\refint\Chapter14_Delegates.dll
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.pdb
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\Chapter14_Delegates.genruntimeconfig.cache
+C:\project\Studying_Csharp\Chapter14_Delegates\obj\Debug\net9.0\ref\Chapter14_Delegates.dll

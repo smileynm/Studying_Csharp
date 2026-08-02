@@ -50,8 +50,8 @@ public static class LinqExercises
     public static decimal CalculateInventoryValue(List<Product> products)
     {
         // TODO
-        decimal sumOfStock = products.Where(p => p.Stock > 0);
-        return 0m;
+        decimal sumOfStock = products.Where(p => p.Stock > 0).Select(p => p.Price * p.Stock).Sum(p => p);
+        return sumOfStock;
     }
 
     // 문제 6
@@ -61,6 +61,7 @@ public static class LinqExercises
     public static Product? FindProduct(List<Product> products, string name)
     {
         // TODO
-        return null;
+        Product? product = products.FirstOrDefault(p => p.Name == name);
+        return product;
     }
 }

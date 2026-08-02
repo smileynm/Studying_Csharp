@@ -1,21 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\",
+  "WorkspaceRootPath": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\projects\\studying_csharp\\chapter13_linq\\linqexercises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\project\\studying_csharp\\chapter13_linq\\linqexercises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|solutionrelative:linqexercises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\projects\\studying_csharp\\chapter13_linq\\lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\project\\studying_csharp\\chapter13_linq\\lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
       "RelativeMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|solutionrelative:lesson.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\projects\\studying_csharp\\chapter13_linq\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\project\\studying_csharp\\chapter13_linq\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\projects\\studying_csharp\\chapter13_linq\\chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|c:\\project\\studying_csharp\\chapter13_linq\\chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B856822F-200F-05A8-D31A-8826745AB8FB}|Chapter13_Linq.csproj|solutionrelative:chaptertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -26,43 +26,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\Product.cs",
+              "DocumentMoniker": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\Product.cs",
               "RelativeDocumentMoniker": "Product.cs",
-              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\Product.cs",
+              "ToolTip": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\Product.cs",
               "RelativeToolTip": "Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-29T15:09:40.235Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-29T15:09:40.235Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ChapterTest.cs",
-              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\ChapterTest.cs",
+              "DocumentMoniker": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\ChapterTest.cs",
               "RelativeDocumentMoniker": "ChapterTest.cs",
-              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\ChapterTest.cs",
+              "ToolTip": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\ChapterTest.cs",
               "RelativeToolTip": "ChapterTest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-29T15:05:50.927Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-29T15:05:50.927Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "LinqExercises.cs",
-              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\LinqExercises.cs",
+              "DocumentMoniker": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\LinqExercises.cs",
               "RelativeDocumentMoniker": "LinqExercises.cs",
-              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\LinqExercises.cs",
+              "ToolTip": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\LinqExercises.cs",
               "RelativeToolTip": "LinqExercises.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAADQAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwEEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-29T15:00:08.389Z",
               "EditorCaption": ""
@@ -71,11 +73,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "LESSON.md",
-              "DocumentMoniker": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\LESSON.md",
+              "DocumentMoniker": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\LESSON.md",
               "RelativeDocumentMoniker": "LESSON.md",
-              "ToolTip": "C:\\Projects\\Studying_Csharp\\Chapter13_Linq\\LESSON.md",
+              "ToolTip": "C:\\project\\Studying_Csharp\\Chapter13_Linq\\LESSON.md",
               "RelativeToolTip": "LESSON.md",
-              "ViewState": "AgIAALQAAAAAAAAAAAAAAJ0AAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAAOMAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
               "WhenOpened": "2026-07-29T13:34:19.876Z",
               "EditorCaption": ""
